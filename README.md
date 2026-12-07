@@ -635,6 +635,7 @@ Open http://localhost:8000.
 - **Free LLM tier.** Great for development; expect rate limits and variable quality for grading steps.
 
 ---
+<img width="1742" height="927" alt="image" src="https://github.com/user-attachments/assets/b47e4cec-5658-4856-8023-a68bc0a18cd7" />
 
 
 
